@@ -1,0 +1,23 @@
+{%- assign pages = site.recipes | concat: site.guides -%}
+{% for s in site.data.seasons %}
+<section class="season" data-key="{{ s.key }}" data-from="{{ s.from }}"{% unless s.key == "christmas" %} hidden{% endunless %}>
+  <div class="band">
+    <h2>{{ s.title }}</h2>
+    <p>{{ s.text }}</p>
+    <div class="grid">
+      {% for u in s.items %}{% assign m = pages | where: "url", u %}{% for r in m limit: 1 %}{% include card.html r=r i=forloop.parentloop.index0 %}{% endfor %}{% endfor %}
+    </div>
+  </div>
+</section>
+{% endfor %}
+<script>
+(function(){
+  var all=[].slice.call(document.querySelectorAll('.season')), d=new Date(),
+      md=('0'+(d.getMonth()+1)).slice(-2)+'-'+('0'+d.getDate()).slice(-2),
+      want=new URLSearchParams(location.search).get('season'),
+      now=all[all.length-1];
+  all.forEach(function(s){if(s.dataset.from<=md)now=s});
+  all.forEach(function(s){if(s.dataset.key===want)now=s});
+  all.forEach(function(s){s.hidden=s!==now});
+})();
+</script>

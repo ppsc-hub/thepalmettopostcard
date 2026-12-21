@@ -1,0 +1,28 @@
+# Home page seasonal spotlight. The page picks the season by date (month-day).
+# Each season runs from its "from" date until the next one starts.
+# Preview any season at thepalmettopostcard.com/?season=summer
+- key: winter
+  from: "01-02"
+  title: Cozy Winter Suppers
+  text: Warm, simple dinners for chilly nights.
+  items: [/recipes/rotisserie-chicken-soup/, /recipes/bolognese-sauce/, /recipes/steak-pizzaiola/, /recipes/sausage-and-peppers/]
+- key: spring
+  from: "03-15"
+  title: Spring in the Lowcountry
+  text: Fresh flowers, light lunches and something pretty for dessert.
+  items: [/guides/tips-for-roses/, /recipes/easy-chicken-salad/, /recipes/pesto-salad/, /recipes/pavlova/]
+- key: summer
+  from: "06-01"
+  title: Summer in the Lowcountry
+  text: Easy food for hot days, with corn, peaches and plenty of shrimp.
+  items: [/recipes/shrimp-tacos/, /recipes/mexican-street-corn-salad/, /recipes/peach-and-blueberry-cobbler/, /recipes/ice-cream-pie/]
+- key: fall
+  from: "09-15"
+  title: Fall Favorites
+  text: Apples, squash and everything you need for Thanksgiving.
+  items: [/recipes/apple-pie-bars/, /recipes/the-harvest-bowl/, /recipes/apple-and-cheese-flights/, /recipes/thanksgiving-steffing/]
+- key: christmas
+  from: "11-27"
+  title: Christmas in the Lowcountry
+  text: Something to sip, something to bake, a gift from the kitchen and a pretty tree.
+  items: [/recipes/christmas-punch/, /recipes/cranberry-orange-shortbread/, /recipes/homemade-hot-fudge/, /guides/christmas-tree-decorating-checklist/]
