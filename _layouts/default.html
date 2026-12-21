@@ -10,6 +10,7 @@
 <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
 </head>
 <body>
+{% if page.intro %}{% include envelope.html %}{% endif %}
 <header class="top">
   <a class="logo" href="{{ '/' | relative_url }}">Palmetto Postcard</a>
   <nav>

@@ -93,3 +93,35 @@ h1{font-size:clamp(36px,6vw,64px)}h2{font-size:clamp(28px,4vw,40px)}
 .flap{position:absolute;left:0;top:0;width:100%;height:58%;z-index:4;transform-origin:top center;transform:perspective(900px) rotateX(calc(var(--flap,0) * 180deg))}
 .intro.open .flap{z-index:1}
 .hint{position:fixed;pointer-events:none;bottom:22px;left:0;right:0;margin:0;text-align:center;font-size:12px;letter-spacing:.04em;color:var(--slate);opacity:calc(1 - var(--p,0) * 8)}
+/* Full-screen envelope: fills the screen, menu appears after it opens */
+.intro{height:300vh}
+.intro .stage{height:100vh;height:100svh}
+.env{width:min(92vw,calc(80svh * 1.6))}
+.envname{font-size:clamp(34px,6.4vw,80px)}
+.stampbox{width:11%}
+.postmark span{font-size:clamp(7px,1.1vw,13px)}
+.flap{height:50%}
+.letter{transform:translateY(calc(var(--rise,0) * -16%)) scale(calc(1 + var(--fade,0) * .06))}
+.lt-hi{font-size:clamp(26px,5vw,60px)}
+.lt-sub{font-size:clamp(14px,1.8vw,20px)}
+.lt-sign{font-size:clamp(18px,2.4vw,28px)}
+@media (orientation:portrait){
+  .env{aspect-ratio:.66;width:min(90vw,calc(76svh * .66))}
+  .envname{font-size:clamp(34px,11vw,64px);line-height:1.8}
+  .stampbox{width:22%;top:5%}
+  .postmark{width:26%;right:30%;top:6%}
+  .postmark span{font-size:clamp(7px,2.2vw,11px)}
+  .flap{height:42%}
+  .lt-hi{font-size:clamp(26px,9vw,48px)}
+  .lt-sub{font-size:clamp(14px,4vw,18px)}
+  .lt-sign{font-size:clamp(18px,5.5vw,28px)}
+}
+.intro .stage{opacity:1}
+.face.back{background:transparent;box-shadow:none}
+.inside{box-shadow:0 18px 40px rgba(39,45,79,.18)}
+.inside,.pocket,.flap{opacity:calc(1 - var(--fade,0))}
+.letter{justify-content:flex-start;padding-top:7%}
+@media (orientation:portrait){
+  .letter{transform:translateY(calc(var(--rise,0) * -30%)) scale(calc(1 + var(--fade,0) * .3))}
+  .lt-hi{font-size:clamp(24px,7.4vw,42px);line-height:1.6}
+}
