@@ -1,6 +1,6 @@
 ---
 title: Ginger Cookies
-category: Baking
+category: Desserts and Baking
 date: 2026-12-18
 art: 2
 description: Chewy, spiced molasses cookies rolled in sugar. The dough can chill up to a day ahead.

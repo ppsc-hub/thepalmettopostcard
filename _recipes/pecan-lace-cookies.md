@@ -1,6 +1,6 @@
 ---
 title: Pecan Lace Cookies
-category: Baking
+category: Desserts and Baking
 date: 2026-12-16
 art: 3
 description: Thin, crisp, orange-kissed pecan cookies. The dough keeps two weeks in the fridge, so bake whenever you like.

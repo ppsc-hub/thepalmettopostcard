@@ -1,6 +1,6 @@
 ---
 title: Homemade Hot Fudge
-category: Desserts
+category: Desserts and Baking
 date: 2026-12-20
 art: 0
 description: Rich, glossy hot fudge made for spooning into little jars. My favorite gift from the kitchen.

@@ -1,6 +1,6 @@
 ---
 title: Apple Pie Sourdough
-category: Baking
+category: Desserts and Baking
 date: 2026-11-20
 art: 0
 description: My basic sourdough loaf with a swirl of buttery cinnamon apples folded in.

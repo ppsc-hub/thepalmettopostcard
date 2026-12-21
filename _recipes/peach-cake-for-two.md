@@ -1,6 +1,6 @@
 ---
 title: Peach Cake for Two
-category: Desserts
+category: Desserts and Baking
 date: 2026-07-28
 art: 2
 description: A little almond-scented sourdough discard cake topped with fresh peaches, baked in the air fryer.

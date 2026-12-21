@@ -1,6 +1,6 @@
 ---
 title: Ice Cream Pie
-category: Desserts
+category: Desserts and Baking
 date: 2026-07-04
 art: 1
 description: An Oreo crust piled with your favorite ice cream. Two quarts makes it extra tall.

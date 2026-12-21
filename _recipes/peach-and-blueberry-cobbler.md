@@ -1,6 +1,6 @@
 ---
 title: Peach and Blueberry Cobbler
-category: Desserts
+category: Desserts and Baking
 date: 2026-12-19
 art: 3
 description: A small-batch cobbler made in the air fryer. Just right for two.

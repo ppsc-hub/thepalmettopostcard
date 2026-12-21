@@ -1,6 +1,6 @@
 ---
 title: Cranberry Orange Shortbread
-category: Baking
+category: Desserts and Baking
 date: 2026-12-21
 art: 1
 description: Buttery slice-and-bake shortbread with orange zest and dried cranberries. Make the dough ahead and bake whenever company's coming.

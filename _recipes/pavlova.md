@@ -1,6 +1,6 @@
 ---
 title: Pavlova Nests
-category: Desserts
+category: Desserts and Baking
 date: 2026-06-15
 art: 1
 description: Crisp outside, marshmallow-soft inside, topped with whipped cream and fresh berries.

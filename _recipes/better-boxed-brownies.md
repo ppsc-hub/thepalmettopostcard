@@ -1,6 +1,6 @@
 ---
 title: Better Boxed Brownies
-category: Desserts
+category: Desserts and Baking
 date: 2026-10-20
 art: 2
 description: Five easy swaps that make a boxed mix taste homemade.

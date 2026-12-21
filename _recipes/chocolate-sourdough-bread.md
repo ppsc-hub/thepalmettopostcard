@@ -1,6 +1,6 @@
 ---
 title: Chocolate Chip Sourdough Bread
-category: Baking
+category: Desserts and Baking
 date: 2026-11-05
 art: 1
 description: A crusty sourdough loaf with pockets of melty chocolate chips.

@@ -1,6 +1,6 @@
 ---
 title: Tate's Dupe Chocolate Chip Cookies
-category: Baking
+category: Desserts and Baking
 date: 2026-12-17
 art: 3
 description: Thin, crispy, buttery chocolate chip cookies like the famous ones in the green bag.
