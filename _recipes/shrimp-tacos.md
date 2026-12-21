@@ -4,8 +4,9 @@ category: Seafood
 date: 2026-12-12
 art: 0
 description: Old Bay shrimp, a honey-lime slaw and a creamy sriracha drizzle, with all the toppings.
+servings: 4 (about 8 tacos)
 ingredients:
-  - Shrimp
+  - 1 lb large shrimp, peeled and deveined
   - Salt, garlic powder and Old Bay seasoning
   - Olive oil
   - Tortillas

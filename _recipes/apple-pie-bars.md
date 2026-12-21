@@ -27,3 +27,4 @@ steps:
   - Spread the apples over the crust, leaving a 1/2-inch border. Pinch off pieces of the pecan dough and scatter them over the top (some apple will peek through).
   - Bake 25 to 30 minutes, until the topping is browned. Cool completely before cutting.
 ---
+*Adapted from Ina Garten.*
