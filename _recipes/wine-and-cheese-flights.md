@@ -1,6 +1,7 @@
 ---
 title: Wine and Cheese Flights
 category: Hosting
+also: [Appetizers]
 date: 2026-12-18
 art: 3
 description: Three wines, each with its own little spread of pairings on paper. An easy, impressive party.

@@ -1,6 +1,7 @@
 ---
 title: Crab Fra Diavolo
 category: Seafood
+also: [Dinner]
 date: 2026-12-20
 art: 0
 description: Fresh blue crabs simmered in a spicy tomato sauce and spooned over pasta.

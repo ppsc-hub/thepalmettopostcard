@@ -1,6 +1,7 @@
 ---
 title: Spicy Palmetto Cheese
 category: Appetizers
+also: [Hosting]
 date: 2026-12-18
 art: 1
 description: Creamy, smoky and spicy, with a kick of Lowcountry heat.

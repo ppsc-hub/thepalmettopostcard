@@ -1,6 +1,7 @@
 ---
 title: Pico de Gallo
 category: Sauces
+also: [Appetizers]
 date: 2026-07-10
 art: 2
 description: Fresh tomato salsa. Draining the tomatoes is the secret to keeping it from getting watery.

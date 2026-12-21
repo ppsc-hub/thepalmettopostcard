@@ -1,6 +1,7 @@
 ---
 title: Shrimp Tacos
 category: Seafood
+also: [Dinner]
 date: 2026-12-12
 art: 0
 description: Old Bay shrimp, a honey-lime slaw and a creamy sriracha drizzle, with all the toppings.

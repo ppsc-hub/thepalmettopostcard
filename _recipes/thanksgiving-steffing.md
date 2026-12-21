@@ -1,6 +1,7 @@
 ---
 title: Thanksgiving Steffing
 category: Sides
+also: [Hosting]
 date: 2026-11-22
 art: 0
 description: My stuffing with spicy sausage, McIntosh apples and celery. Crispy on top, soft inside.

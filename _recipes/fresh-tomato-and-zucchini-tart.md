@@ -1,6 +1,7 @@
 ---
 title: Fresh Tomato and Zucchini Tart
 category: Appetizers
+also: [Dinner]
 date: 2026-08-20
 art: 1
 description: A rustic summer tart with Dijon, ricotta and garden tomatoes. Slice it with a pizza cutter.

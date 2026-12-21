@@ -1,6 +1,7 @@
 ---
 title: Buffalo Chicken Dip
 category: Appetizers
+also: [Hosting]
 date: 2026-10-05
 art: 3
 description: Game-day favorite made easy with a rotisserie chicken. Works in the air fryer or the oven.

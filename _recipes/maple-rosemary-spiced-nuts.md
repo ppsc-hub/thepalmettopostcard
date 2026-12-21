@@ -1,6 +1,7 @@
 ---
 title: Maple Rosemary Spiced Nuts
 category: Hosting
+also: [Appetizers]
 date: 2026-12-19
 art: 3
 description: Sweet, smoky and a little spicy. Set out a bowl for guests or package them up as gifts.

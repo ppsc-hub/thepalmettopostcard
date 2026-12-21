@@ -1,6 +1,7 @@
 ---
 title: Antipasto Skewers
 category: Hosting
+also: [Appetizers]
 date: 2026-12-14
 art: 2
 description: A party platter on a stick. Thread on whatever you love and let everyone grab and go.

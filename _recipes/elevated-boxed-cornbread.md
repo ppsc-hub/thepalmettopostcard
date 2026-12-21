@@ -1,6 +1,7 @@
 ---
 title: Elevated Boxed Cornbread
 category: Sides
+also: [Desserts and Baking]
 date: 2026-11-10
 art: 2
 description: A few easy upgrades for a boxed mix. A great make-ahead side for Thanksgiving.

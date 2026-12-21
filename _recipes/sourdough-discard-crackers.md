@@ -1,6 +1,7 @@
 ---
 title: Sourdough Discard Crackers
 category: Appetizers
+also: [Desserts and Baking]
 date: 2026-10-01
 art: 1
 description: Crispy, cheesy crackers that put your sourdough discard to good use.

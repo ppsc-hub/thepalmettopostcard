@@ -1,6 +1,7 @@
 ---
 title: Shrimp Ceviche
 category: Seafood
+also: [Appetizers]
 date: 2026-07-15
 art: 3
 description: Shrimp "cooked" in fresh lime juice with onion, cilantro and a kick of heat. Make it the day before.

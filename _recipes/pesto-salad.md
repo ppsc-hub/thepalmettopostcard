@@ -1,6 +1,7 @@
 ---
 title: Pesto Grain Salad
 category: Salads
+also: [Sides]
 date: 2026-08-15
 art: 1
 description: Any grain, a pile of veggies, feta and pesto. Add chicken, steak, salmon or shrimp for a heartier meal.
