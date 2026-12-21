@@ -150,8 +150,9 @@ button.btn{font-family:inherit;font-size:16px;cursor:pointer}
 .season .grid{grid-template-columns:repeat(4,minmax(0,1fr));margin-bottom:0}
 .season p{margin:0;font-size:19px}
 @media(max-width:700px){.season .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}}
-.shead{display:flex;align-items:center;gap:clamp(24px,4vw,56px);margin-bottom:32px}
-.shead img{width:min(52%,600px);aspect-ratio:3/2;object-fit:cover;border-radius:10px;display:block}
-.shead h2{font-size:clamp(32px,4.4vw,54px)}
-@media(max-width:700px){.shead{flex-direction:column;align-items:stretch;gap:20px;margin-bottom:24px}.shead img{width:100%}}
 @media(max-width:480px){.guide .rpic.photo{max-width:none}}
+/* Season heading with a small tilted postcard photo on the right */
+.shead{display:flex;align-items:center;justify-content:space-between;gap:24px;margin-bottom:28px}
+.shead h2{font-size:clamp(30px,4.4vw,50px)}
+.shead img{order:2;flex:none;width:210px;aspect-ratio:4/3;object-fit:cover;box-sizing:border-box;border:7px solid #FFFCF6;border-radius:4px;transform:rotate(3deg);box-shadow:0 3px 12px rgba(39,45,79,.18)}
+@media(max-width:700px){.shead{gap:16px;margin-bottom:22px}.shead img{width:112px;aspect-ratio:1;border-width:5px}.season .shead p{font-size:17px}}

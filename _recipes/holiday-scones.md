@@ -4,7 +4,6 @@ category: Desserts and Baking
 also: [Breakfast, Hosting]
 date: 2026-12-21
 art: 1
-image: /assets/img/holiday-scones.jpg
 description: My own scone recipe is coming soon. Until then, here's a simple classic version to serve warm with jam.
 servings: 8
 # STAND-IN: written by Claude, not the owner's recipe. Replace ingredients, steps and description when the owner sends theirs.
