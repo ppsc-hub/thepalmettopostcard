@@ -1,0 +1,14 @@
+---
+layout: default
+title: Guides and Tips
+description: Easy hosting checklists, flower tips, gift ideas and favorite things from Lowcountry SC.
+permalink: /guides/
+---
+<section class="band">
+  <h1>Guides and Tips</h1>
+  <p>Hosting checklists, flower tips and a few of my favorite things.</p>
+  <div class="grid">
+    {% assign all = site.guides | sort: "order" %}
+    {% for g in all %}{% include card.html r=g i=forloop.index0 %}{% endfor %}
+  </div>
+</section>

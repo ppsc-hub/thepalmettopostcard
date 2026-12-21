@@ -13,8 +13,13 @@ collections:
   recipes:
     output: true
     permalink: /recipes/:name/
+  guides:
+    output: true
+    permalink: /guides/:name/
 defaults:
   - scope: {type: recipes}
     values: {layout: recipe}
+  - scope: {type: guides}
+    values: {layout: guide, category: Guide}
 plugins: [jekyll-seo-tag, jekyll-sitemap]
 exclude: [README.md]

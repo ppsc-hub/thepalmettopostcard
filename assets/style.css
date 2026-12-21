@@ -125,3 +125,15 @@ h1{font-size:clamp(36px,6vw,64px)}h2{font-size:clamp(28px,4vw,40px)}
   .letter{transform:translateY(calc(var(--rise,0) * -30%)) scale(calc(1 + var(--fade,0) * .3))}
   .lt-hi{font-size:clamp(24px,7.4vw,42px);line-height:1.6}
 }
+
+/* Guides */
+.gbody{max-width:720px;margin-top:40px}
+.gbody h2{font-size:28px;margin:1.4em 0 .4em}
+.gbody li{padding:5px 0}
+.disclose{font-size:15px;color:var(--slate)}
+.gbody .checks{list-style:none;padding-left:0}
+.gbody .checks li{position:relative;padding-left:34px}
+.gbody .checks li::before{content:"";position:absolute;left:0;top:10px;width:16px;height:16px;border:2px solid var(--moss);border-radius:4px}
+.gbody .shop{list-style:none;padding:0}
+.gbody .shop li{display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;padding:16px 0;border-bottom:1px solid var(--bone)}
+@media print{.top,.foot,.back,.guide .btn,.rpic{display:none}body{background:#fff}.gbody{margin-top:10px}}
