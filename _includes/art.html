@@ -1,10 +1,12 @@
 {%- assign n = include.n | default: 0 | modulo: 5 -%}
 {%- assign bgs = "#A9B29B,#E0DDD1,#8B9DA0,#D8C79A,#B98B6E" | split: "," -%}
 {%- assign foods = "#B98B6E,#6E8267,#D8C79A,#7C6947,#546670" | split: "," -%}
+{%- assign tops = "#D8C79A,#A9B29B,#B98B6E,#E0DDD1,#A9B29B" | split: "," -%}
 <svg class="art" viewBox="0 0 100 125" role="img" aria-label="{{ include.title }}">
   <rect width="100" height="125" fill="{{ bgs[n] }}"/>
-  <ellipse cx="50" cy="70" rx="38" ry="38" fill="#F7F1E6"/>
-  <ellipse cx="50" cy="70" rx="29" ry="29" fill="{{ foods[n] }}"/>
-  <path d="M33 66 q8-9 17 0 q9 9 17 0" stroke="#F7F1E6" stroke-width="3" fill="none" opacity=".7"/>
-  <circle cx="40" cy="78" r="4" fill="#F7F1E6" opacity=".6"/><circle cx="60" cy="80" r="3" fill="#272D4F" opacity=".35"/>
+  <ellipse cx="50" cy="74" rx="40" ry="14" fill="#272D4F" opacity=".12"/>
+  <ellipse cx="50" cy="68" rx="38" ry="14" fill="#F7F1E6"/>
+  <ellipse cx="50" cy="64" rx="25" ry="9" fill="{{ foods[n] }}"/>
+  <path d="M27 62 q23-26 46 0" fill="{{ foods[n] }}"/>
+  <g fill="{{ tops[n] }}"><circle cx="40" cy="50" r="3.2"/><circle cx="50" cy="45" r="3.2"/><circle cx="60" cy="50" r="3.2"/><circle cx="45" cy="56" r="2.6"/><circle cx="56" cy="57" r="2.6"/></g>
 </svg>
