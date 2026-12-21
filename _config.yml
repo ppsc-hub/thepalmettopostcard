@@ -1,8 +1,8 @@
 title: Palmetto Postcard
 tagline: Meet me in the kitchen
 description: Easy, doable recipes and simple hosting from Lowcountry SC, made with what's already in your pantry.
-url: "https://ppsc-hub.github.io"
-baseurl: "/thepalmettopostcard"   # becomes "" when thepalmettopostcard.com is connected
+url: "https://thepalmettopostcard.com"
+baseurl: ""
 email: palmettopostcardsc@gmail.com
 social:
   instagram: https://www.instagram.com/palmetto_postcard
