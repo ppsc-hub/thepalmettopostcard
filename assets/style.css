@@ -66,3 +66,30 @@ h1{font-size:clamp(36px,6vw,64px)}h2{font-size:clamp(28px,4vw,40px)}
 .foot .logo{color:var(--cream)}.foot p{margin:4px 0 0}
 .foot .links{display:flex;flex-wrap:wrap;gap:8px 20px;align-items:center}
 .foot a{color:var(--cream)}
+
+/* Envelope intro on the home page */
+.intro{height:280vh;position:relative}
+.intro .stage{position:sticky;top:0;height:100vh;display:grid;place-items:center;overflow:hidden;opacity:calc(1 - var(--fade,0))}
+.env{position:relative;width:min(84vw,560px);aspect-ratio:1.6;transform:perspective(1400px) rotateY(calc(var(--flip,0) * 180deg)) scale(calc(1 + var(--fade,0) * .08));cursor:pointer}
+.face{position:absolute;inset:0;border-radius:6px;background:#FFFCF6;box-shadow:0 18px 40px rgba(39,45,79,.18),0 2px 6px rgba(39,45,79,.08)}
+.face.back{transform:rotateY(180deg);visibility:hidden}
+.intro.flipped .face.back{visibility:visible}
+.intro.flipped .face.front{visibility:hidden}
+.front{display:grid;place-items:center}
+.envname{margin:0;font:400 clamp(26px,5.4vw,46px)/1.6 "Homemade Apple",cursive;color:var(--moss);text-align:center;padding:0 8%}
+.stampbox{position:absolute;top:7%;right:5%;width:12%;padding:4px;background:#fff;border:2px dotted #E0DDD1;box-shadow:0 1px 3px rgba(0,0,0,.12);transform:rotate(3deg)}
+.stampbox svg{display:block;width:100%}
+.postmark{position:absolute;top:9%;right:19%;width:14%;aspect-ratio:1;border:2px solid rgba(124,105,71,.55);border-radius:50%;display:grid;place-items:center;transform:rotate(-12deg)}
+.postmark span{font:700 clamp(6px,1.2vw,10px)/1.2 Nunito,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:rgba(124,105,71,.75);text-align:center}
+.postmark::after{content:"";position:absolute;left:100%;top:30%;width:120%;height:40%;border-top:2px solid rgba(124,105,71,.4);border-bottom:2px solid rgba(124,105,71,.4)}
+.inside{position:absolute;inset:0;border-radius:6px;background:#E9E2D3;z-index:1}
+.letter{position:absolute;left:5%;right:5%;top:6%;height:88%;z-index:2;background:var(--cream);border-radius:4px;box-shadow:0 2px 8px rgba(39,45,79,.12);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4% 6%;
+  transform:translateY(calc(var(--rise,0) * -62%)) scale(calc(1 + var(--fade,0) * .15))}
+.lt-hi{margin:0;font:400 clamp(18px,3.8vw,32px)/1.7 "Homemade Apple",cursive;color:var(--moss)}
+.lt-sub{margin:.3em 0 0;font-size:clamp(12px,1.9vw,16px)}
+.lt-sign{margin:.4em 0 0;font:400 clamp(14px,2.4vw,20px)/1.6 "Homemade Apple",cursive;color:var(--brown)}
+.pocket{position:absolute;left:0;bottom:0;width:100%;height:100%;z-index:3;border-radius:6px}
+.flap{position:absolute;left:0;top:0;width:100%;height:58%;z-index:4;transform-origin:top center;transform:perspective(900px) rotateX(calc(var(--flap,0) * 180deg))}
+.intro.open .flap{z-index:1}
+.hint{position:fixed;pointer-events:none;bottom:22px;left:0;right:0;margin:0;text-align:center;font-size:12px;letter-spacing:.04em;color:var(--slate);opacity:calc(1 - var(--p,0) * 8)}
