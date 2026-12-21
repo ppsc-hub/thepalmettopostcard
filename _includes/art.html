@@ -1,12 +1,13 @@
-{%- assign n = include.n | default: 0 | modulo: 5 -%}
-{%- assign bgs = "#A9B29B,#E0DDD1,#8B9DA0,#D8C79A,#B98B6E" | split: "," -%}
-{%- assign foods = "#B98B6E,#6E8267,#D8C79A,#7C6947,#546670" | split: "," -%}
-{%- assign tops = "#D8C79A,#A9B29B,#B98B6E,#E0DDD1,#A9B29B" | split: "," -%}
+{%- comment -%} Food drawings from the owner's design picker. m=moss b=cream a=mud d=sage k=navy {%- endcomment -%}
+{%- assign n = include.n | default: 0 | modulo: 4 -%}
 <svg class="art" viewBox="0 0 100 125" role="img" aria-label="{{ include.title }}">
-  <rect width="100" height="125" fill="{{ bgs[n] }}"/>
-  <ellipse cx="50" cy="74" rx="40" ry="14" fill="#272D4F" opacity=".12"/>
-  <ellipse cx="50" cy="68" rx="38" ry="14" fill="#F7F1E6"/>
-  <ellipse cx="50" cy="64" rx="25" ry="9" fill="{{ foods[n] }}"/>
-  <path d="M27 62 q23-26 46 0" fill="{{ foods[n] }}"/>
-  <g fill="{{ tops[n] }}"><circle cx="40" cy="50" r="3.2"/><circle cx="50" cy="45" r="3.2"/><circle cx="60" cy="50" r="3.2"/><circle cx="45" cy="56" r="2.6"/><circle cx="56" cy="57" r="2.6"/></g>
+{%- if n == 0 -%}
+  <rect width="100" height="125" fill="#6E8267"/><circle cx="50" cy="62" r="34" fill="#F7F1E6"/><circle cx="50" cy="62" r="26" fill="#7C6947"/><path d="M34 58 q8-10 16 0 q8 10 16 0" stroke="#A9B29B" stroke-width="4" fill="none"/>
+{%- elsif n == 1 -%}
+  <rect width="100" height="125" fill="#A9B29B"/><path d="M18 60 h64 l-8 26 h-48z" fill="#F7F1E6"/><ellipse cx="50" cy="60" rx="32" ry="8" fill="#7C6947"/><circle cx="40" cy="56" r="3" fill="#272D4F"/><circle cx="58" cy="57" r="3" fill="#272D4F"/>
+{%- elsif n == 2 -%}
+  <rect width="100" height="125" fill="#6E8267"/><rect x="20" y="48" width="60" height="38" rx="6" fill="#F7F1E6"/><path d="M20 58 q30-22 60 0" fill="#A9B29B"/><circle cx="38" cy="50" r="5" fill="#7C6947"/><circle cx="58" cy="48" r="5" fill="#6E8267"/>
+{%- else -%}
+  <rect width="100" height="125" fill="#A9B29B"/><path d="M26 52 h48 l-6 34 h-36z" fill="#F7F1E6"/><path d="M30 52 q20-14 40 0" fill="#7C6947"/><circle cx="44" cy="46" r="4" fill="#F7F1E6"/><circle cx="56" cy="47" r="4" fill="#F7F1E6"/>
+{%- endif %}
 </svg>
