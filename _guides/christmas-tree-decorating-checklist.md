@@ -2,6 +2,7 @@
 title: Christmas Tree Decorating Checklist
 order: 2
 icon: tree
+image: /assets/img/christmas-tree-and-labs.jpg
 printable: true
 description: Five steps, done in the right order, turn any tree from "meh" to magazine-worthy.
 ---

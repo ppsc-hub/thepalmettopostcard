@@ -2,8 +2,13 @@
 {% for s in site.data.seasons %}
 <section class="season" data-key="{{ s.key }}" data-from="{{ s.from }}"{% unless s.key == "christmas" %} hidden{% endunless %}>
   <div class="band">
-    <h2>{{ s.title }}</h2>
-    <p>{{ s.text }}</p>
+    <div class="shead">
+      {% if s.photo %}<img src="{{ s.photo | relative_url }}" alt="{{ s.photo_alt }}">{% endif %}
+      <div>
+        <h2>{{ s.title }}</h2>
+        <p>{{ s.text }}</p>
+      </div>
+    </div>
     <div class="grid">
       {% for u in s.items %}{% assign m = pages | where: "url", u %}{% for r in m limit: 1 %}{% include card.html r=r i=forloop.parentloop.index0 %}{% endfor %}{% endfor %}
     </div>

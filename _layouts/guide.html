@@ -11,7 +11,7 @@ layout: default
       {% if page.affiliate %}<p class="disclose">As an Amazon Associate I earn from qualifying purchases, at no extra cost to you.</p>{% endif %}
       {% if page.printable %}<button class="btn line" type="button" onclick="print()">Print this list</button>{% endif %}
     </div>
-    <div class="rpic">{% include guide-art.html icon=page.icon title=page.title %}</div>
+    <div class="rpic{% if page.image %} photo{% endif %}">{% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% else %}{% include guide-art.html icon=page.icon title=page.title %}{% endif %}</div>
   </div>
   <div class="gbody">
     {{ content }}

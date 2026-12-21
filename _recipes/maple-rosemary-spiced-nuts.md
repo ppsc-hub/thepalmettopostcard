@@ -4,6 +4,7 @@ category: Hosting
 also: [Appetizers]
 date: 2026-12-19
 art: 3
+image: /assets/img/maple-rosemary-spiced-nuts.jpg
 description: Sweet, smoky and a little spicy. Set out a bowl for guests or package them up as gifts.
 ingredients:
   - 3 cups mixed nuts, roasted and unsalted
