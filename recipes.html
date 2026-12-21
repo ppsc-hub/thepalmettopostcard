@@ -1,0 +1,27 @@
+---
+layout: default
+title: Recipes
+permalink: /recipes/
+---
+<section class="band">
+  <h1>Recipes</h1>
+  <label class="search" for="q"><span>Search by ingredient or dish</span><input id="q" type="search" placeholder="Try shrimp, peaches, dip..."></label>
+  <div class="chips" id="chips">
+    <button type="button" data-c="" aria-pressed="true">All</button>
+    {% for c in site.recipe_types %}{% assign has = site.recipes | where: "category", c %}{% if has.size > 0 %}<button type="button" data-c="{{ c }}" aria-pressed="false">{{ c }}</button>{% endif %}{% endfor %}
+  </div>
+  <div class="grid" id="list">
+    {% assign all = site.recipes | sort: "title" %}
+    {% for r in all %}{% include card.html r=r i=forloop.index0 %}{% endfor %}
+  </div>
+  <p id="none" hidden>No recipes match that yet.</p>
+</section>
+<script>
+{
+  const q=document.getElementById('q'),cards=[...document.querySelectorAll('#list .card')],chips=document.getElementById('chips');
+  let cat='';
+  const run=()=>{const t=q.value.trim().toLowerCase();let n=0;cards.forEach(c=>{const ok=(!cat||c.dataset.cat===cat)&&(!t||c.dataset.text.includes(t));c.hidden=!ok;if(ok)n++});document.getElementById('none').hidden=n>0};
+  q.addEventListener('input',run);
+  chips.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;cat=b.dataset.c;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));run()});
+}
+</script>

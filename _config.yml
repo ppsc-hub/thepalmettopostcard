@@ -1,0 +1,20 @@
+title: Palmetto Postcard
+tagline: Meet me in the kitchen
+description: Easy, doable recipes and simple hosting from Lowcountry SC, made with what's already in your pantry.
+url: "https://ppsc-hub.github.io"
+baseurl: "/thepalmettopostcard"   # becomes "" when thepalmettopostcard.com is connected
+email: palmettopostcardsc@gmail.com
+social:
+  instagram: https://www.instagram.com/palmetto_postcard
+  facebook: https://www.facebook.com/palmettopostcard
+  tiktok: https://www.tiktok.com/@stephaniesisk7195
+recipe_types: [Dinner, Seafood, Appetizers, Salads, Soups, Desserts, Baking, Breakfast, Hosting]
+collections:
+  recipes:
+    output: true
+    permalink: /recipes/:name/
+defaults:
+  - scope: {type: recipes}
+    values: {layout: recipe}
+plugins: [jekyll-seo-tag, jekyll-sitemap]
+exclude: [README.md]

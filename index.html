@@ -1,0 +1,38 @@
+---
+layout: default
+title: Meet me in the kitchen
+---
+<section class="hero">
+  <div class="htext">
+    <h1>Meet me in the kitchen</h1>
+    <p>Easy, doable recipes and simple hosting from Lowcountry SC, made with what's already in your pantry and fridge.</p>
+    <div class="btns">
+      <a class="btn" href="{{ '/recipes/' | relative_url }}">Browse recipes</a>
+      <a class="btn line" href="{{ '/about/' | relative_url }}">About Steph</a>
+    </div>
+  </div>
+  <figure class="postcard">
+    <img src="{{ '/assets/img/marsh-sunset.jpg' | relative_url }}" alt="Lowcountry marsh at sunset">
+    <figcaption><span>Greetings from the Lowcountry</span><i class="stamp">SC</i></figcaption>
+  </figure>
+</section>
+<section class="series">
+  <b>What's for Dinner?</b><span>Pull Up a Chair</span><span>Gimme a Bite</span><span>Pantry Raid</span>
+</section>
+<section class="band">
+  <h2>Fresh from the kitchen</h2>
+  <p>Real recipes, nothing fussy.</p>
+  <div class="grid">
+    {% assign recent = site.recipes | sort: "date" | reverse %}
+    {% for r in recent limit: 8 %}{% include card.html r=r i=forloop.index0 %}{% endfor %}
+  </div>
+  <a class="btn" href="{{ '/recipes/' | relative_url }}">See all recipes</a>
+</section>
+<section class="hello band">
+  <img src="{{ '/assets/img/steph-and-the-labs.jpg' | relative_url }}" alt="Steph at home with the two Labs" loading="lazy">
+  <div>
+    <h2>Hi, I'm Steph</h2>
+    <p>I share the recipes and hosting tricks my family kept asking me to write down. Everything here is doable on a regular weeknight, usually with two Labs underfoot.</p>
+    <a class="btn line" href="{{ '/about/' | relative_url }}">More about me</a>
+  </div>
+</section>

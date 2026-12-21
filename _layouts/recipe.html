@@ -1,0 +1,42 @@
+---
+layout: default
+---
+<article class="recipe">
+  <div class="rhead">
+    <div>
+      <a class="back" href="{{ '/recipes/' | relative_url }}">← All recipes</a>
+      <small>{{ page.category }}</small>
+      <h1>{{ page.title }}</h1>
+      {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+      <ul class="facts">
+        {% if page.servings %}<li><b>Serves</b>{{ page.servings }}</li>{% endif %}
+        {% if page.prep %}<li><b>Prep</b>{{ page.prep }}</li>{% endif %}
+        {% if page.cook %}<li><b>Cook</b>{{ page.cook }}</li>{% endif %}
+      </ul>
+    </div>
+    <div class="rpic">{% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% else %}{% include art.html n=page.art title=page.title %}{% endif %}</div>
+  </div>
+  <div class="rbody">
+    <section><h2>Ingredients</h2><ul class="ing">{% for i in page.ingredients %}<li>{{ i }}</li>{% endfor %}</ul></section>
+    <section><h2>Directions</h2><ol class="steps">{% for s in page.steps %}<li>{{ s }}</li>{% endfor %}</ol>
+      {{ content }}
+      <p class="sign">Meet me in the kitchen, Steph</p>
+    </section>
+  </div>
+</article>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Recipe",
+  "name": {{ page.title | jsonify }},
+  "author": {"@type": "Person", "name": "Steph, Palmetto Postcard"},
+  "description": {{ page.description | jsonify }},
+  {% if page.image %}"image": [{{ page.image | absolute_url | jsonify }}],{% endif %}
+  {% if page.servings %}"recipeYield": {{ page.servings | jsonify }},{% endif %}
+  {% if page.prep_iso %}"prepTime": "{{ page.prep_iso }}",{% endif %}
+  {% if page.cook_iso %}"cookTime": "{{ page.cook_iso }}",{% endif %}
+  "recipeCategory": {{ page.category | jsonify }},
+  "recipeIngredient": {{ page.ingredients | jsonify }},
+  "recipeInstructions": [{% for s in page.steps %}{"@type": "HowToStep", "text": {{ s | jsonify }}}{% unless forloop.last %},{% endunless %}{% endfor %}]
+}
+</script>

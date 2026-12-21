@@ -1,0 +1,5 @@
+<a class="card" href="{{ include.r.url | relative_url }}" data-cat="{{ include.r.category }}" data-text="{{ include.r.title | downcase }} {{ include.r.category | downcase }} {{ include.r.ingredients | join: ' ' | downcase | escape }}">
+  {% if include.r.image %}<img src="{{ include.r.image | relative_url }}" alt="{{ include.r.title }}" loading="lazy">{% else %}{% include art.html n=include.i title=include.r.title %}{% endif %}
+  <small>{{ include.r.category }}</small>
+  <span>{{ include.r.title }}</span>
+</a>

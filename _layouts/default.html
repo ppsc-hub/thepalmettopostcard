@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{% seo %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Nunito:wght@400;700&family=Homemade+Apple&display=swap">
+<link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="{{ '/' | relative_url }}">Palmetto Postcard</a>
+  <nav>
+    <a href="{{ '/' | relative_url }}">Home</a>
+    <a href="{{ '/recipes/' | relative_url }}">Recipes</a>
+    <a href="{{ '/about/' | relative_url }}">About</a>
+    <a href="{{ '/contact/' | relative_url }}">Contact</a>
+  </nav>
+</header>
+<main>{{ content }}</main>
+<footer class="foot">
+  <div><span class="logo">Palmetto Postcard</span><p>{{ site.tagline }}.</p></div>
+  <div class="links">
+    <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+    <a href="{{ site.social.instagram }}">Instagram</a>
+    <a href="{{ site.social.facebook }}">Facebook</a>
+    <a href="{{ site.social.tiktok }}">TikTok</a>
+  </div>
+</footer>
+</body>
+</html>
