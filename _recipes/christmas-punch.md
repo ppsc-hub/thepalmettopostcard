@@ -3,7 +3,7 @@ title: Pomegranate Pineapple Christmas Punch
 category: Hosting
 date: 2026-12-21
 art: 3
-image: /assets/img/christmas-punch-closeup.jpg
+image: /assets/img/christmas-punch-pour.jpg
 description: A sparkling pomegranate and pineapple punch with rosemary honey syrup. Use cava, or sparkling water to skip the alcohol.
 servings: 6
 ingredients:
