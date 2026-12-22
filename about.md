@@ -4,7 +4,10 @@ title: About
 permalink: /about/
 ---
 <section class="about band">
+<div class="pc pc-about"><figure class="postcard">
 <img src="{{ '/assets/img/steph.jpg' | relative_url }}" alt="Steph">
+<figcaption><span></span>{% include pstamp.html %}</figcaption>
+</figure></div>
 <div markdown="1">
 
 # Hi, I'm Steph

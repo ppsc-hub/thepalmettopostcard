@@ -13,6 +13,7 @@ layout: default
         {% if page.prep %}<li><b>Prep</b>{{ page.prep }}</li>{% endif %}
         {% if page.cook %}<li><b>Cook</b>{{ page.cook }}</li>{% endif %}
       </ul>
+      <button class="btn line print" type="button" onclick="window.print()">Print recipe</button>
     </div>
     <div class="rpic">{% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% elsif page.drawing %}{% include food/{{ page.drawing }}.svg title=page.title %}{% else %}{% include art.html n=page.art title=page.title %}{% endif %}</div>
   </div>
@@ -23,6 +24,7 @@ layout: default
       <p class="sign">Meet me in the kitchen, Steph</p>
     </section>
   </div>
+  <p class="pfoot">thepalmettopostcard.com &middot; Meet me in the kitchen</p>
 </article>
 <script type="application/ld+json">
 {
