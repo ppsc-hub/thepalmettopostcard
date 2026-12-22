@@ -2,8 +2,8 @@
 title: Crunchy Asian Slaw with Pork
 category: Salads
 also: [Dinner]
-date: 2026-12-02
-art: 2
+date: 2026-09-22
+drawing: crunchy-asian-slaw-with-pork
 description: Hoisin-glazed pork (or chicken) over a big crunchy slaw with a peanut-lime dressing.
 ingredients:
   - 3 to 4 thinly sliced pork chops, or 2 small chicken breasts

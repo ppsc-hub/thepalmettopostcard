@@ -1,8 +1,8 @@
 ---
 title: Pavlova Nests
 category: Desserts and Baking
-date: 2026-06-15
-art: 1
+date: 2026-07-05
+drawing: pavlova
 description: Crisp outside, marshmallow-soft inside, topped with whipped cream and fresh berries.
 servings: 11 to 12 nests
 cook: 1 hour 15 minutes, plus 30 minutes resting in the oven

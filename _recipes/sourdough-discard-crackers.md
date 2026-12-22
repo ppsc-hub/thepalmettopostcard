@@ -2,8 +2,8 @@
 title: Sourdough Discard Crackers
 category: Appetizers
 also: [Desserts and Baking]
-date: 2026-10-01
-art: 1
+date: 2026-10-08
+drawing: sourdough-discard-crackers
 description: Crispy, cheesy crackers that put your sourdough discard to good use.
 ingredients:
   - 1 cup sourdough discard (stirred down)

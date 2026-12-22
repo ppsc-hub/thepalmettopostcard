@@ -2,8 +2,8 @@
 title: Pico de Gallo
 category: Sauces
 also: [Appetizers]
-date: 2026-07-10
-art: 2
+date: 2026-07-16
+drawing: pico-de-gallo
 description: Fresh tomato salsa. Draining the tomatoes is the secret to keeping it from getting watery.
 ingredients:
   - 1 cup finely chopped white onion (about 1 small)

@@ -1,8 +1,8 @@
 ---
 title: Almond Cloud Cookies
 category: Desserts and Baking
-date: 2026-12-20
-art: 1
+date: 2026-12-08
+drawing: almond-cloud-cookies
 description: Crackly, snow-dusted shells over soft, chewy almond centers, topped with toasted pine nuts. Naturally gluten-free.
 servings: About 24 cookies
 prep: 15 minutes

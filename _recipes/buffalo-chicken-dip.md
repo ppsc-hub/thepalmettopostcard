@@ -2,8 +2,8 @@
 title: Buffalo Chicken Dip
 category: Appetizers
 also: [Hosting]
-date: 2026-10-05
-art: 3
+date: 2026-09-24
+drawing: buffalo-chicken-dip
 description: Game-day favorite made easy with a rotisserie chicken. Works in the air fryer or the oven.
 ingredients:
   - 2 cups cooked, shredded chicken (I use a rotisserie chicken to make it easy)

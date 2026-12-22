@@ -1,8 +1,8 @@
 ---
 title: Better Boxed Brownies
 category: Desserts and Baking
-date: 2026-10-20
-art: 2
+date: 2026-10-30
+drawing: better-boxed-brownies
 description: Five easy swaps that make a boxed mix taste homemade.
 ingredients:
   - 1 box brownie mix, plus what the box calls for

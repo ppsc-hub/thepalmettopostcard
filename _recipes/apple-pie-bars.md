@@ -1,8 +1,8 @@
 ---
 title: Apple Pie Bars
 category: Desserts and Baking
-date: 2026-12-12
-art: 3
+date: 2026-11-19
+drawing: apple-pie-bars
 description: A buttery shortbread crust, cinnamon apples and a pecan crumble on top. Perfect to make ahead and freeze.
 ingredients:
   - "Crust: 1 pound (4 sticks) unsalted butter, at room temperature"

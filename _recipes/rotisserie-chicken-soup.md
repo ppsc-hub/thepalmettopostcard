@@ -2,8 +2,8 @@
 title: Rotisserie Chicken Soup
 category: Soups
 also: [Dinner]
-date: 2026-11-25
-art: 1
+date: 2026-09-03
+drawing: rotisserie-chicken-soup
 description: One rotisserie chicken, three meals. This soup uses the bones for a rich, homemade-tasting broth.
 ingredients:
   - 1 rotisserie chicken, most of the meat removed and set aside

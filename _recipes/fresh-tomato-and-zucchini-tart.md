@@ -2,8 +2,8 @@
 title: Fresh Tomato and Zucchini Tart
 category: Appetizers
 also: [Dinner]
-date: 2026-08-20
-art: 1
+date: 2026-08-13
+drawing: fresh-tomato-and-zucchini-tart
 description: A rustic summer tart with Dijon, ricotta and garden tomatoes. Slice it with a pizza cutter.
 cook: 35 to 40 minutes
 cook_iso: PT40M

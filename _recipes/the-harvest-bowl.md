@@ -2,8 +2,8 @@
 title: The Harvest Bowl
 category: Salads
 also: [Dinner]
-date: 2026-10-15
-art: 1
+date: 2026-10-05
+drawing: the-harvest-bowl
 description: Roasted squash, Brussels sprouts, beets and chicken over grains with a peach cider vinaigrette.
 servings: 1 to 2
 ingredients:

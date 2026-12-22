@@ -2,8 +2,8 @@
 title: Mexican Street Corn Salad
 category: Salads
 also: [Sides]
-date: 2026-07-20
-art: 0
+date: 2026-07-27
+drawing: mexican-street-corn-salad
 description: Charred corn, lime, cotija and jalapeño. Great on its own or topped with blackened shrimp.
 ingredients:
   - 4 ears fresh corn, husked, or 3 cups frozen sweet corn, thawed (I use Trader Joe's)

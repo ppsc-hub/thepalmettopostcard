@@ -1,8 +1,8 @@
 ---
 title: Tate's Dupe Chocolate Chip Cookies
 category: Desserts and Baking
-date: 2026-12-17
-art: 3
+date: 2026-08-09
+drawing: tates-dupe-chocolate-chip-cookies
 description: Thin, crispy, buttery chocolate chip cookies like the famous ones in the green bag.
 cook: 12 to 15 minutes
 cook_iso: PT15M

@@ -1,8 +1,8 @@
 ---
 title: Easy Chicken Salad
 category: Salads
-date: 2026-09-15
-art: 0
+date: 2026-09-02
+drawing: easy-chicken-salad
 description: Rotisserie chicken, crunchy celery and sweet apple or grapes. On greens, in a sandwich or on toasted sourdough.
 ingredients:
   - 2 cups cooked chicken (rotisserie chicken is so easy and flavorful)

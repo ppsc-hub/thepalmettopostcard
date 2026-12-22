@@ -2,7 +2,7 @@
 title: Cranberry Orange Shortbread
 category: Desserts and Baking
 date: 2026-12-21
-art: 1
+drawing: cranberry-orange-shortbread
 description: Buttery slice-and-bake shortbread with orange zest and dried cranberries. Make the dough ahead and bake whenever company's coming.
 servings: About 24 cookies
 cook: 10 to 12 minutes, plus at least 4 hours chilling

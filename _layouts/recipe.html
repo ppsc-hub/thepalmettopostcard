@@ -14,7 +14,7 @@ layout: default
         {% if page.cook %}<li><b>Cook</b>{{ page.cook }}</li>{% endif %}
       </ul>
     </div>
-    <div class="rpic">{% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% else %}{% include art.html n=page.art title=page.title %}{% endif %}</div>
+    <div class="rpic">{% if page.image %}<img src="{{ page.image | relative_url }}" alt="{{ page.title }}">{% elsif page.drawing %}{% include food/{{ page.drawing }}.svg title=page.title %}{% else %}{% include art.html n=page.art title=page.title %}{% endif %}</div>
   </div>
   <div class="rbody">
     <section><h2>Ingredients</h2><ul class="ing">{% for i in page.ingredients %}<li>{{ i }}</li>{% endfor %}</ul></section>

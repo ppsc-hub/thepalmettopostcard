@@ -1,8 +1,8 @@
 ---
 title: Sausage and Peppers
 category: Dinner
-date: 2026-12-15
-art: 2
+date: 2026-09-08
+drawing: sausage-and-peppers
 description: Spicy sausage, sweet peppers and onions in a quick tomato sauce. On its own, in a sub or over egg noodles.
 ingredients:
   - 6 to 8 sausage links (I like spicy or hot)

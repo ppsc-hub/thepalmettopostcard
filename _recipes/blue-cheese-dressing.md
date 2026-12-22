@@ -1,8 +1,8 @@
 ---
 title: Blue Cheese Dressing
 category: Sauces
-date: 2026-09-01
-art: 0
+date: 2026-08-03
+drawing: blue-cheese-dressing
 description: Five ingredients, one stir. Way better than the bottle.
 ingredients:
   - 1/3 cup mayo (I use Duke's)

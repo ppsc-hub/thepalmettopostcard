@@ -1,8 +1,8 @@
 ---
 title: Pour-Over Chicken Parm
 category: Dinner
-date: 2026-12-10
-art: 3
+date: 2026-08-31
+drawing: pour-over-chicken-parm
 description: Crispy chicken that stays crunchy because the bubbly, cheesy sauce gets poured over at the very end.
 ingredients:
   - 28 oz can whole tomatoes (I prefer San Marzano)

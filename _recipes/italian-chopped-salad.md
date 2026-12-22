@@ -1,8 +1,8 @@
 ---
 title: Deconstructed Italian Chopped Salad
 category: Salads
-date: 2026-08-05
-art: 2
+date: 2026-11-04
+drawing: italian-chopped-salad
 description: Crisp iceberg, salami, ham, provolone and pepperoncini with a lemony parm dressing.
 ingredients:
   - 1 head iceberg lettuce, chopped

@@ -156,3 +156,9 @@ button.btn{font-family:inherit;font-size:16px;cursor:pointer}
 .shead h2{font-size:clamp(30px,4.4vw,50px)}
 .shead img{order:2;flex:none;width:210px;aspect-ratio:4/3;object-fit:cover;box-sizing:border-box;border:7px solid #FFFCF6;border-radius:4px;transform:rotate(3deg);box-shadow:0 3px 12px rgba(39,45,79,.18)}
 @media(max-width:700px){.shead{gap:16px;margin-bottom:22px}.shead img{width:112px;aspect-ratio:1;border-width:5px}.season .shead p{font-size:17px}}
+/* Sort buttons on the recipes page */
+.sort{display:flex;flex-wrap:wrap;align-items:center;gap:4px 18px;margin:0 0 26px;font-size:16px}
+.sort span{color:var(--slate)}
+.sort button{font:inherit;font-weight:700;color:var(--slate);background:none;border:0;border-bottom:2px solid transparent;padding:8px 0;cursor:pointer}
+.sort button[aria-pressed=true]{color:var(--navy);border-color:var(--moss)}
+.sort button:focus-visible{outline:2px solid var(--navy);outline-offset:3px}

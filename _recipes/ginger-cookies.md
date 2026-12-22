@@ -1,8 +1,8 @@
 ---
 title: Ginger Cookies
 category: Desserts and Baking
-date: 2026-12-18
-art: 2
+date: 2026-11-03
+drawing: ginger-cookies
 description: Chewy, spiced molasses cookies rolled in sugar. The dough can chill up to a day ahead.
 cook: 12 to 16 minutes
 cook_iso: PT16M

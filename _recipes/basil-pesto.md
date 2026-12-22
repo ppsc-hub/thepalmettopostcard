@@ -1,8 +1,8 @@
 ---
 title: Basil Pesto
 category: Sauces
-date: 2026-08-10
-art: 3
+date: 2026-10-01
+drawing: basil-pesto
 description: Bright homemade pesto with a little melted butter for extra richness. Keeps two weeks in the fridge.
 ingredients:
   - 2 cups packed basil leaves

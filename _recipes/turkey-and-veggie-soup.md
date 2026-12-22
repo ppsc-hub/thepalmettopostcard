@@ -2,8 +2,8 @@
 title: Turkey and Veggie Soup
 category: Soups
 also: [Dinner]
-date: 2026-11-28
-art: 2
+date: 2026-11-29
+drawing: turkey-and-veggie-soup
 description: The best thing to do with your Thanksgiving turkey. The carcass makes a rich, dark broth.
 ingredients:
   - 1 turkey carcass from a roasted turkey, extra meat removed

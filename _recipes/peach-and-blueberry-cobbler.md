@@ -1,8 +1,8 @@
 ---
 title: Peach and Blueberry Cobbler
 category: Desserts and Baking
-date: 2026-12-19
-art: 3
+date: 2026-06-27
+drawing: peach-and-blueberry-cobbler
 description: A small-batch cobbler made in the air fryer. Just right for two.
 servings: 2 large servings
 cook: 20 minutes

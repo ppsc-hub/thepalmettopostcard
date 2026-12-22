@@ -1,8 +1,8 @@
 ---
 title: Egg Bites
 category: Breakfast
-date: 2026-10-12
-art: 0
+date: 2026-07-25
+drawing: egg-bites
 description: Make-ahead breakfast bites with 28 grams of protein in two. Heat and go all week.
 cook: 20 to 25 minutes
 cook_iso: PT25M

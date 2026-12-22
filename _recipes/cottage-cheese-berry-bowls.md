@@ -1,8 +1,8 @@
 ---
 title: Cottage Cheese Berry Bowls
 category: Breakfast
-date: 2026-12-08
-art: 3
+date: 2026-09-06
+drawing: cottage-cheese-berry-bowls
 description: A warm, cheesecake-like breakfast baked in the air fryer, full of protein and berries.
 servings: 1
 cook: 12 to 15 minutes

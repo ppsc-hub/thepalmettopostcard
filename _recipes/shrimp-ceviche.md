@@ -2,8 +2,8 @@
 title: Shrimp Ceviche
 category: Seafood
 also: [Appetizers]
-date: 2026-07-15
-art: 3
+date: 2026-09-13
+drawing: shrimp-ceviche
 description: Shrimp "cooked" in fresh lime juice with onion, cilantro and a kick of heat. Make it the day before.
 ingredients:
   - 1 lb raw shrimp, cleaned and cut into small pieces

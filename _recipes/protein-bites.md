@@ -1,8 +1,8 @@
 ---
 title: Protein Bites
 category: Breakfast
-date: 2026-10-25
-art: 0
+date: 2026-08-12
+drawing: protein-bites
 description: No-bake oat bites made with a crumbled protein bar. Grab one on the way out the door.
 servings: About 12 bites
 ingredients:

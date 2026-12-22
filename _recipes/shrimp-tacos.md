@@ -2,8 +2,8 @@
 title: Shrimp Tacos
 category: Seafood
 also: [Dinner]
-date: 2026-12-12
-art: 0
+date: 2026-08-08
+drawing: shrimp-tacos
 description: Old Bay shrimp, a honey-lime slaw and a creamy sriracha drizzle, with all the toppings.
 servings: 4 (about 8 tacos)
 ingredients:

@@ -1,8 +1,8 @@
 ---
 title: Perfect Mashed Potatoes
 category: Sides
-date: 2026-11-18
-art: 0
+date: 2026-11-17
+drawing: perfect-mashed-potatoes
 description: My tips for fluffy, never-gummy mashed potatoes, plus how to make them ahead.
 servings: 6 to 8
 cook: 15 to 20 minutes

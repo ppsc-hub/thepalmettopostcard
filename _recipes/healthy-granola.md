@@ -1,8 +1,8 @@
 ---
 title: Healthy Granola
 category: Breakfast
-date: 2026-09-20
-art: 3
+date: 2026-10-27
+drawing: healthy-granola
 description: A big batch of maple-coconut granola you can make your own. If I'm only having a few guests, I halve it.
 cook: 20 to 24 minutes
 cook_iso: PT24M

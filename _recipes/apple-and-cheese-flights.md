@@ -2,8 +2,8 @@
 title: Apple and Cheese Flights
 category: Hosting
 also: [Appetizers]
-date: 2026-11-15
-art: 1
+date: 2026-11-06
+drawing: apple-and-cheese-flights
 description: Five apples, five cheeses, tasted from mild to bold. The easiest fall board there is.
 ingredients:
   - Pink Lady apple + goat cheese

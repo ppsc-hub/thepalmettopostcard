@@ -2,8 +2,8 @@
 title: Homemade Hot Fudge
 category: Desserts and Baking
 also: [Sauces]
-date: 2026-12-20
-art: 0
+date: 2026-12-13
+drawing: homemade-hot-fudge
 description: Rich, glossy hot fudge made for spooning into little jars. My favorite gift from the kitchen.
 ingredients:
   - 1 cup heavy cream (240 ml)

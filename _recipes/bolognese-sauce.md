@@ -2,8 +2,8 @@
 title: Bolognese Sauce
 category: Dinner
 also: [Sauces]
-date: 2026-12-05
-art: 1
+date: 2026-11-13
+drawing: bolognese-sauce
 description: A slow, cozy meat sauce with a splash of wine and milk. Serve it over your favorite pasta.
 ingredients:
   - 1 medium onion, chopped
