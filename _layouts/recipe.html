@@ -1,7 +1,8 @@
 ---
 layout: default
 ---
-<article class="recipe">
+{% capture rtext %}{{ page.ingredients | join: " " }} {{ page.steps | join: " " }} {{ content | strip_html }}{% endcapture %}{% assign rlen = rtext | size %}
+<article class="recipe{% if rlen > 1050 %} long{% endif %}">
   <div class="rhead">
     <div>
       <a class="back" href="{{ '/recipes/' | relative_url }}">← All recipes</a>

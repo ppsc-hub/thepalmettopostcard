@@ -234,33 +234,36 @@ button.btn{font-family:var(--sans);font-size:16px}
 .offer h2{font-size:24px;margin:0 0 8px}
 .offer p{margin:0;font-size:17px}
 .mailnote{margin:16px 0 0;font-size:15px;color:var(--slate);overflow-wrap:anywhere}
-.socials{display:flex;gap:12px;margin-top:34px}
-.socials a{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(39,45,79,.35);transition:transform .3s var(--ease),background .2s,color .2s,box-shadow .3s}
+.socials{display:flex;gap:10px;margin-top:34px}
+.socials a{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:var(--navy);box-shadow:inset 0 0 0 1.5px rgba(39,45,79,.35);transition:transform .3s var(--ease),background .2s,color .2s,box-shadow .3s}
 .socials a:hover{background:var(--navy);color:var(--cream);transform:translateY(-2px);box-shadow:inset 0 0 0 1.5px var(--navy),0 14px 24px -12px rgba(39,45,79,.55)}
 .socials a:active{transform:scale(.96)}
-.socials svg{width:22px;height:22px}
+.socials svg{width:17px;height:17px}
 /* Print recipe */
-.print{margin-top:22px}
+.facts+.print{margin-top:38px}
 .pfoot{display:none}
 @media print{
-@page{margin:.6in}
+@page{margin:.5in}
 html,body{background:#fff!important;background-image:none!important}
-body{font-size:12pt;line-height:1.5;color:#000}
-.print,.rpic{display:none!important}
+body{font-size:11pt;line-height:1.4;color:#000}
+.print,.rpic,.rhead small{display:none!important}
 .recipe{padding:0;max-width:none}
 .rhead{display:block}
-.rhead h1{font-size:28pt;margin:0 0 6pt}
-.lede{font-size:12pt;max-width:none}
-.facts{margin-top:12pt}
-.facts li{background:#fff;border:1px solid #aaa;border-radius:8px;padding:5pt 10pt;font-size:11pt}
-.rbody{display:block;margin-top:16pt;padding-top:14pt;border-top:1.5px solid #272D4F}
-.rbody section+section{margin-top:16pt}
-.rbody h2{font-size:18pt}
-.ing li{padding:5pt 0 5pt 22pt;border-bottom:1px dotted #aaa;break-inside:avoid}
-.ing li::before{width:9px;height:9px;border-radius:2px;background:none;border:1.3px solid #272D4F;top:.6em;left:2px}
-.steps li{break-inside:avoid;padding:0 0 10pt 38pt}
-.steps li::before{background:none;color:#272D4F;border:1.3px solid #272D4F;width:26px;height:26px;font-size:12pt;top:-2px}
+.rhead h1{font-size:26pt;line-height:1.1;margin:0 0 4pt}
+.lede{font-size:11pt;max-width:none;margin:0}
+.facts{margin-top:8pt;gap:8pt}
+.facts li{background:#fff;border:1px solid #aaa;border-radius:6px;padding:3pt 9pt;font-size:10pt}
+.facts b{font-size:7.5pt;line-height:1.4}
+.rbody{display:grid;grid-template-columns:minmax(0,.38fr) minmax(0,.62fr);gap:22pt;margin-top:12pt;padding-top:10pt;border-top:1.5px solid #272D4F}
+.rbody h2{font-size:15pt;margin:0 0 4pt}
+.ing li{padding:3pt 0 3pt 18pt;border-bottom:1px dotted #aaa;break-inside:avoid;font-size:10.5pt;line-height:1.35}
+.ing li::before{width:8px;height:8px;border-radius:2px;background:none;border:1.3px solid #272D4F;top:.55em;left:2px}
+.steps li{break-inside:avoid;padding:0 0 7pt 30pt;font-size:10.5pt;line-height:1.4}
+.steps li::before{background:none;color:#272D4F;border:1.3px solid #272D4F;width:21px;height:21px;font-size:10pt;top:-1px}
+.long .ing li,.long .steps li{font-size:9.5pt;line-height:1.3}
+.long .steps li{padding-bottom:5pt}
+.long .rhead h1{font-size:22pt}
 .sign{display:none}
-.pfoot{display:block;margin-top:24pt;padding-top:8pt;border-top:1px solid #aaa;font-size:10pt;color:#555}
+.pfoot{display:block;margin-top:10pt;padding-top:5pt;border-top:1px solid #aaa;font-size:9pt;color:#555}
 a{color:inherit;text-decoration:none}
 }
