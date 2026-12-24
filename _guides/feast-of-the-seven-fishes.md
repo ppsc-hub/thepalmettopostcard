@@ -13,13 +13,13 @@ The Feast of the Seven Fishes is an Italian-American Christmas Eve tradition: a 
 2. **Crab: Crab Cakes.** Shape them the day before and bake them when everyone arrives. [Get the crab cake recipe →](/recipes/crab-cakes/)
 3. **Salmon: Smoked salmon board.** No cooking. Add crackers, cream cheese, lemon and capers.
 4. **Anchovies or sardines: Tinned fish and toast.** Open a good tin and serve it with crusty bread and butter.
-5. **Clams: Linguine with clams.** Canned clams, garlic, olive oil, a splash of white wine and pasta.
+5. **Clams: Saffron Clams.** Steamed open in white wine, garlic and saffron, with crunchy bread for the broth. [Get the saffron clams recipe →](/recipes/saffron-clams/)
 6. **Mussels: Steamed mussels.** Simmer them in white wine and garlic until they open. Toss any that stay closed.
 7. **Cod: Baked cod.** Olive oil, lemon and buttery breadcrumbs, all on one sheet pan.
 
 ## Easy swaps
 
-- Want one showstopper pasta? Make my [Crab Fra Diavolo](/recipes/crab-fra-diavolo/) in place of the linguine.
+- Want a pasta on the table? Add my [Crab Fra Diavolo](/recipes/crab-fra-diavolo/).
 - Can't find mussels? Use scallops, calamari or whatever looks good at the seafood counter.
 - Seven feels like too many? Do three. It's still a feast.
 
@@ -34,8 +34,8 @@ The Feast of the Seven Fishes is an Italian-American Christmas Eve tradition: a 
 
 1. **An hour before:** put together the salmon board and tinned fish. Keep the salmon in the fridge until guests arrive.
 2. **When guests arrive:** set out the cold dishes and bake the crab cakes.
-3. **While everyone snacks:** boil the pasta water and bake the cod.
-4. **Last:** toss the linguine and steam the mussels. They only take a few minutes.
+3. **While everyone snacks:** simmer the saffron broth for the clams and bake the cod.
+4. **Last:** add the clams to the broth and steam the mussels. Both are done when the shells open, about 10 minutes.
 
 ## Tips that make it manageable
 
